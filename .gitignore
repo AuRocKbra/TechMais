@@ -1,0 +1,5 @@
+#Ide
+.idea
+
+#Banco de ddados
+*.db
